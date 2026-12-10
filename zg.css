@@ -1,0 +1,33 @@
+/* Styles ajoutés pour la maquette, valeurs reprises de DA.md (couleurs #0c0d1a, #fffbf6, #d9d8c7, #380402 ; rayon 5px ; Fakt Pro / Canela) */
+.zg-table-wrap{overflow-x:auto;margin:24px 0}
+.zg-table{width:100%;border-collapse:collapse;font-family:"Fakt Pro",sans-serif;font-size:14px;line-height:20px;color:#0c0d1a}
+.zg-table caption{caption-side:bottom;text-align:left;font-size:12px;color:#556d83;padding-top:8px}
+.zg-table th,.zg-table td{padding:12px 14px;border-bottom:1px solid #d9d8c7;text-align:left;font-weight:400}
+.zg-table thead th{background:#fffbf6;font-weight:500}
+.zg-table tbody th{font-weight:500}
+.zg-faq{border-bottom:1px solid #d9d8c7;padding:18px 0}
+.zg-faq summary{cursor:pointer;font-family:"Fakt Pro",sans-serif;font-weight:500;font-size:15px;color:#0c0d1a;list-style:none;position:relative;padding-right:30px}
+.zg-faq summary::after{content:"+";position:absolute;right:0;top:-2px;font-size:20px}
+.zg-faq[open] summary::after{content:"−"}
+.zg-faq p{margin-top:12px}
+.zg-palier{font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
+.zg-price{font-weight:500;margin-top:8px}
+.zg-villes{margin-top:16px;line-height:26px}
+.zg-annot{position:relative}
+.zg-pin{position:absolute;left:-44px;top:0;z-index:20;width:30px;height:30px;border-radius:50%;background:#380402;color:#fff;font:500 14px/30px "Fakt Pro",sans-serif;text-align:center;box-shadow:0 0 0 3px #fff}
+.zg-annot-wide>.zg-pin,section.zg-annot>.zg-pin{left:16px;top:8px}
+.zg-byline .zg-pin{left:-40px}
+.zg-legend{position:fixed;left:16px;bottom:16px;z-index:1000;width:330px;max-height:70vh;overflow:auto;background:#fff;border:1px solid #0c0d1a;border-radius:5px;padding:16px 18px;font:400 12.5px/17px "Fakt Pro",sans-serif;color:#0c0d1a}
+.zg-legend-title{font-family:Canela,serif;font-size:20px;line-height:24px;margin:8px 0 10px}
+.zg-legend ol{margin:0;padding-left:0;list-style:none;counter-reset:z}
+.zg-legend li{counter-increment:z;position:relative;padding-left:30px;margin-bottom:8px}
+.zg-legend li::before{content:counter(z);position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:#380402;color:#fff;text-align:center;font-size:11px;line-height:20px}
+.zg-legend-foot{color:#556d83;font-size:11px;margin-top:8px}
+.zg-legend-toggle{background:#0c0d1a;color:#fff;border:0;border-radius:5px;padding:6px 12px;font:500 12px "Fakt Pro",sans-serif;cursor:pointer}
+body.zg-hide .zg-pin{display:none}
+body.zg-hide .zg-legend ol,body.zg-hide .zg-legend-title,body.zg-hide .zg-legend-foot{display:none}
+body.zg-hide .zg-legend{width:auto}
+.zg-table th,.zg-table td{white-space:nowrap}
+@media (max-width:989px){.zg-pin{left:0;top:0;width:26px;height:26px;line-height:26px;font-size:12px}.rich-text__text.zg-annot{padding-top:36px}.zg-byline{padding-top:34px}.zg-byline .zg-pin{left:0;top:0}.image-with-text-sticky__title.zg-annot{padding-top:34px}section.zg-annot>.zg-pin,.zg-annot-wide>.zg-pin{left:16px;top:4px}}
+@media (max-width:749px){.zg-legend{position:static;width:auto;max-height:none;margin:24px 16px;border-radius:5px}.zg-table{font-size:13px}.zg-table th,.zg-table td{padding:10px}}
+.rte .zg-table{table-layout:auto!important;width:auto!important;min-width:100%}.zg-table-wrap{max-width:100%;-webkit-overflow-scrolling:touch}
